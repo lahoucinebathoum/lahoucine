@@ -1,0 +1,37 @@
+   header {
+     background-color: rgb(243, 241, 230);
+      height:1%: center; /* centre le texte horizontalement */
+      line-height: 3; /* centre le texte verticalement */
+      color: black; /* texte noir */
+      font-size:15px; /* texte petit */
+      font-family: Arial, sans-serif;
+    }
+    /* CSS */
+
+.conteneur {
+  display: flex;        /* aligne les divs sur la même ligne */
+  flex-wrap: wrap;      /* si ça dépasse, passe à la ligne suivante */
+  gap: 10px;            /* espace entre les divs */
+  justify-content: center; /* centre les divs horizontalement */
+}
+
+.image-box {
+  width: 150px;         /* largeur de chaque div */
+  height: 150px;        /* hauteur fixe (optionnel) */
+  overflow: hidden;     /* coupe l'image si elle dépasse */
+  border: 1px solid #ccc; /* bordure pour visualiser la div */
+  display: flex;/* Transforme le conteneur en un "flex container". 
+                           Cela permet d'aligner facilement ses enfants horizontalement ou verticalement. */
+
+  align-items: center; /* Aligne les éléments enfants **verticalement** au centre du conteneur flex. 
+                           Si le conteneur est horizontal (row), ça centre les enfants de haut en bas. */
+  justify-content: center;/* Aligne les éléments enfants **horizontalement** au centre du conteneur flex. 
+                           Si le conteneur est horizontal (row), ça centre les enfants de gauche à droite. */
+}
+
+.image-box img {
+  width: 100%;          /* l'image prend toute la largeur de la div */
+  height: auto;         /* garde les proportions */
+}
+
+
